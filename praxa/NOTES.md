@@ -155,6 +155,11 @@ clean ./setup.sh                                      # about 10 min
 ./run.sh ultrasound_liver_scan --rule-based --episodes 1 --headless    # verify
 ```
 
+This folder belongs at `i4h-workflows/praxa/`: it imports the checkout's `i4h_arena` and is
+started from the checkout's root. It was built and checked against i4h-workflows commit
+`9e09d05`. If it is kept in a repository of its own, clone that as
+`/workspace/i4h-workflows/praxa`.
+
 The container exports `UV_PROJECT_ENVIRONMENT`, `UV_PYTHON`, `UV_PYTHON_PREFERENCE` and
 `VIRTUAL_ENV`; with them set, `./setup.sh` installs into the container's own environment.
 `clean` removes them for one command. `./run.sh` and `praxa/run.sh` do not need it.
